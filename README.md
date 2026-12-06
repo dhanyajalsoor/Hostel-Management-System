@@ -148,3 +148,9 @@ Open http://localhost:8080/api.html : a table of every endpoint (like the Lumen 
    `PORT` is set by Railway automatically; do not set it yourself.
 5. App service > **Settings > Networking > Generate Domain**. Open `https://<your-domain>/` (dashboard), `/api.html` (API guide) and `/health`.
 6. The `HostelStudents` table is created automatically on first start (`ddl-auto=update`). If the deploy fails, check **Deployments > View logs**: "Communications link failure" or "Access denied" means a MYSQL* variable is missing or wrong.
+
+7. https://hostel-management-system-production-d27cccb6.up.railway.app/
+
+<img width="1886" height="865" alt="Screenshot 2026-12-06 232122" src="https://github.com/user-attachments/assets/2fba0b6e-162c-43aa-b7cf-62a1863d6fad" />
+
+
