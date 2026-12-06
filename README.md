@@ -153,4 +153,7 @@ Open http://localhost:8080/api.html : a table of every endpoint (like the Lumen 
 
 <img width="1886" height="865" alt="Screenshot 2026-12-06 232122" src="https://github.com/user-attachments/assets/2fba0b6e-162c-43aa-b7cf-62a1863d6fad" />
 
+<img width="1779" height="871" alt="Screenshot 2026-12-06 232138" src="https://github.com/user-attachments/assets/c72a11d2-1e22-437a-821a-5dbe96088411" />
+<img width="1795" height="731" alt="Screenshot 2026-12-06 232204" src="https://github.com/user-attachments/assets/ee09e50d-219b-4755-907e-4171934d2bad" />
+
 
