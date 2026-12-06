@@ -1,0 +1,98 @@
+:root {
+    --brand-dark: #1e3a5f;
+    --brand-light: #2f6db5;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background-color: #f2f5fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.app-navbar {
+    background: linear-gradient(90deg, var(--brand-dark), var(--brand-light));
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.brand-icon {
+    font-size: 1.8rem;
+}
+
+.brand-title {
+    letter-spacing: 0.06em;
+    font-size: clamp(1rem, 3.5vw, 1.5rem);
+}
+
+.stat-card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.stat-icon {
+    font-size: 2.2rem;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    word-break: break-word;
+}
+
+.report-box {
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    padding: 0.9rem;
+    background: #fafbfd;
+}
+
+#pendingFees {
+    background-color: #e9ecef;
+    font-weight: 600;
+}
+
+#pendingFees.is-invalid {
+    color: #dc3545;
+}
+
+.table th {
+    white-space: nowrap;
+    font-size: 0.85rem;
+}
+
+.table td {
+    font-size: 0.92rem;
+}
+
+.action-btn {
+    padding: 0.15rem 0.5rem;
+}
+
+#studentName {
+    font-family: inherit;
+}
+
+@media (max-width: 575.98px) {
+    .stat-value {
+        font-size: 1.25rem;
+    }
+}
+
+.page-title {
+    color: var(--brand-dark);
+    letter-spacing: 1px;
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+}
