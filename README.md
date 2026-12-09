@@ -45,8 +45,9 @@ Dependencies (pom.xml): spring-boot-starter-web, spring-boot-starter-data-jpa, m
 - `hostel.room.min=101` / `hostel.room.max=500` : allowed rooms 101 to 500 (the frontend dropdowns are loaded from the backend).
 - Port 8080.
 
-hostel-management-system/
+
 '''text
+Hostel-Management-System/
 │
 ├── pom.xml
 ├── Dockerfile
@@ -61,7 +62,7 @@ hostel-management-system/
 └── src/
     └── main/
         ├── java/
-        │   └── [your package]/
+        │   └── [your-package-name]/
         │       ├── HostelManagementApplication.java
         │       │
         │       ├── entity/
@@ -94,7 +95,8 @@ hostel-management-system/
                 │
                 └── js/
                     └── app.js
-  '''
+'''
+
 ## 4. Run in Eclipse
 1. File > Import > Maven > Existing Maven Projects > select this folder > Finish.
 2. Use a JDK 17 or newer (Window > Preferences > Java > Installed JREs). Right-click project > Maven > Update Project (Force Update).
