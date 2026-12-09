@@ -215,7 +215,7 @@ Open http://localhost:8080/api.html : a table of every endpoint (like the Lumen 
 6. The `HostelStudents` table is created automatically on first start (`ddl-auto=update`). If the deploy fails, check **Deployments > View logs**: "Communications link failure" or "Access denied" means a MYSQL* variable is missing or wrong.
 
 7. https://hostel-management-system-production-d27cccb6.up.railway.app/
-Dashboard
+
 <img width="1886" height="865" alt="Screenshot 2026-12-06 232122" src="https://github.com/user-attachments/assets/2fba0b6e-162c-43aa-b7cf-62a1863d6fad" />
 
 <img width="1779" height="871" alt="Screenshot 2026-12-06 232138" src="https://github.com/user-attachments/assets/c72a11d2-1e22-437a-821a-5dbe96088411" />
