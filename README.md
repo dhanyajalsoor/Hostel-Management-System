@@ -1,5 +1,23 @@
 # HOSTEL MANAGEMENT SYSTEM (Spring Boot + MySQL + Bootstrap 5)
+1.Technologies Used:
 
+Backend: Java 17, Spring Boot 3.2.5
+
+Frontend: HTML5, CSS3, JavaScript, Bootstrap 5
+
+Database: MySQL
+
+ORM: Spring Data JPA, Hibernate
+
+Build Tool: Maven
+
+API Testing: Postman
+
+Database Tool: MySQL Workbench
+
+Deployment: Docker, Railway
+
+Version Control: Git, GitHub
 ## 1. Architecture
 ```
 Browser (index.html + css/style.css + js/app.js, served by Spring Boot from /static)
@@ -25,8 +43,55 @@ Dependencies (pom.xml): spring-boot-starter-web, spring-boot-starter-data-jpa, m
 - `CORS_ALLOWED_ORIGINS` (default `*`) lists browser origins allowed to call `/api/**`.
 - `hostel.room.capacity=3` : max students per room (change freely).
 - `hostel.room.min=101` / `hostel.room.max=500` : allowed rooms 101 to 500 (the frontend dropdowns are loaded from the backend).
-- Port 8080.
-
+- Port 8080. 
+hostel-management-system/
+│
+├── pom.xml
+├── Dockerfile
+├── railway.json
+├── .dockerignore
+├── .gitignore
+├── README.md
+│
+├── database/
+│   └── hostel_management.sql
+│
+└── src/
+    └── main/
+        ├── java/
+        │   └── [your package]/
+        │       ├── HostelManagementApplication.java
+        │       │
+        │       ├── entity/
+        │       │   └── HostelStudent.java
+        │       │
+        │       ├── dto/
+        │       │   └── HostelStudentDTO.java
+        │       │
+        │       ├── repository/
+        │       │   └── HostelRepository.java
+        │       │
+        │       ├── service/
+        │       │   ├── HostelService.java
+        │       │   └── HostelServiceImpl.java
+        │       │
+        │       ├── controller/
+        │       │   └── HostelController.java
+        │       │
+        │       └── exception/
+        │           └── GlobalExceptionHandler.java
+        │
+        └── resources/
+            ├── application.properties
+            │
+            └── static/
+                ├── index.html
+                ├── api.html
+                ├── css/
+                │   └── style.css
+                │
+                └── js/
+                    └── app.js
 ## 4. Run in Eclipse
 1. File > Import > Maven > Existing Maven Projects > select this folder > Finish.
 2. Use a JDK 17 or newer (Window > Preferences > Java > Installed JREs). Right-click project > Maven > Update Project (Force Update).
